@@ -22,6 +22,10 @@ add this statement in `AndroidManifest.xml`
 ```Java
 KakaoConfig kakaoConfig = new KakaoConfig.Builder()
                 .setRequireEmail()
+                .setRequireAgeRange()
+                .setRequireBirthday()
+                .setRequireEmail()
+                .setRequireGender()
                 .build();
 
 RxSocialLogin.addType(SocialType.KAKAO, kakaoConfig);
