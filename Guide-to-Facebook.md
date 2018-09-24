@@ -18,11 +18,11 @@ add this statement in `AndroidManifest.xml`
 
 ## Config Objects
 ```Java
-FacebookConfig facebookConfig = new FacebookConfig.Builder()
-                .setApplicationId("YOUR-API-KEY")
+val facebookConfig = FacebookConfig.Builder()
+                .setApplicationId(getString(R.string.facebook_api_key))
                 .setRequireEmail()
-                .build();
+                .setBehaviorOnCancel()
+                .build()
 
-
-RxSocialLogin.addType(SocialType.FACEBOOK, facebookConfig);
+RxSocialLogin.addType(PlatformType.FACEBOOK, facebookConfig)
 ```
