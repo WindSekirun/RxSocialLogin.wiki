@@ -7,12 +7,11 @@ implementation 'com.naver.nid:naveridlogin-android-sdk:4.2.0'
 
 ## Config Objects
 ```
-NaverConfig naverConfig = new NaverConfig.Builder()
-                .setAuthClientId("YOUR-API-KEY")
-                .setAuthClientSecret("YOUR-API-KEY")
+val naverConfig = NaverConfig.Builder()
+                .setAuthClientId(getString(R.string.naver_api_id))
+                .setAuthClientSecret(getString(R.string.naver_api_secret))
                 .setClientName(getString(R.string.app_name))
-                .build();
+                .build()
 
-
-RxSocialLogin.addType(SocialType.NAVER, naverConfig);
+RxSocialLogin.addType(PlatformType.NAVER, naverConfig)
 ```
