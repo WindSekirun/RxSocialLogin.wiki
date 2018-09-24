@@ -20,13 +20,13 @@ add this statement in `AndroidManifest.xml`
 
 ## Config Objects
 ```Java
-KakaoConfig kakaoConfig = new KakaoConfig.Builder()
+val kakaoConfig = KakaoConfig.Builder()
                 .setRequireEmail()
                 .setRequireAgeRange()
                 .setRequireBirthday()
                 .setRequireEmail()
                 .setRequireGender()
-                .build();
+                .build()
 
-RxSocialLogin.addType(SocialType.KAKAO, kakaoConfig);
+RxSocialLogin.addType(PlatformType.KAKAO, kakaoConfig)
 ```
