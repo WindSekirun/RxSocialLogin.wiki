@@ -1,10 +1,10 @@
 ## Config Objects
 ```
-WordpressConfig wordpressConfig = new WordpressConfig.Builder()
-                .setClientId("<YOUR CLIENT ID>")
-                .setClientSecret("<YOUR CLIENT SECRET>")
+val wordpressConfig = WordpressConfig.Builder()
+                .setClientId(getString(R.string.wordpress_api_key))
+                .setClientSecret(getString(R.string.wordpress_api_secret))
                 .setRedirectUri("http://example.com/oauth/callback")
-                .build();
+                .build()
 
-SocialLogin.addType(SocialType.WORDPRESS, wordpressConfig);
+RxSocialLogin.addType(PlatformType.WORDPRESS, wordpressConfig)
 ```
