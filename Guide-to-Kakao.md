@@ -24,5 +24,5 @@ KakaoConfig kakaoConfig = new KakaoConfig.Builder()
                 .setRequireEmail()
                 .build();
 
-SocialLogin.addType(SocialType.KAKAO, kakaoConfig);
+RxSocialLogin.addType(SocialType.KAKAO, kakaoConfig);
 ```
