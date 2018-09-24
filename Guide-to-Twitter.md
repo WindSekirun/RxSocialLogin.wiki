@@ -13,5 +13,5 @@ TwitterConfig twitterConfig = new TwitterConfig.Builder()
                 .build();
 
 
-SocialLogin.addType(SocialType.TWITTER, twitterConfig);
+RxSocialLogin.addType(SocialType.TWITTER, twitterConfig);
 ```
