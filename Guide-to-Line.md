@@ -1,9 +1,8 @@
 ## Config Objects
 ```Java
-LineConfig lineConfig = new LineConfig.Builder()
-                .setChannelId("<YOUR-API-KEY>")
-                .build();
+val lineConfig = LineConfig.Builder()
+                .setChannelId(getString(R.string.line_api_channel))
+                .build()
 
-
-SocialLogin.addType(SocialType.LINE, lineConfig);
+RxSocialLogin.addType(PlatformType.LINE, lineConfig)
 ```
