@@ -1,1 +1,1 @@
-Welcome to the RxSocialLogin wiki!
+This wiki is a space that writes something not covered in the README.
