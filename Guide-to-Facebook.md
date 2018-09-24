@@ -17,7 +17,7 @@ add this statement in `AndroidManifest.xml`
 ```
 
 ## Config Objects
-```Java
+```kotlin
 val facebookConfig = FacebookConfig.Builder()
                 .setApplicationId(getString(R.string.facebook_api_key))
                 .setRequireEmail()
