@@ -1,11 +1,11 @@
 ## Config Objects
 ```
-LinkedinConfig linkedinConfig = new LinkedinConfig.Builder()
-                .setClientId("<YOUR CLIENT ID>")
-                .setClientSecret("<YOUR CLIENT SECRET>")
-                .setRequireEmail()
+val linkedinConfig = LinkedinConfig.Builder()
                 .setRedirectUri("http://example.com/oauth/callback")
-                .build();
+                .setRequireEmail()
+                .setClientId(getString(R.string.linkedin_api_key))
+                .setClientSecret(getString(R.string.linkedin_api_secret))
+                .build()
 
-RxSocialLogin.addType(SocialType.LINKEDIN, linkedinConfig);
+RxSocialLogin.addType(PlatformType.LINKEDIN, linkedinConfig)
 ```
