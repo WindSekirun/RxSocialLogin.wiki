@@ -1,10 +1,10 @@
 ## Config Objects
 ```
-YahooConfig yahooConfig = new YahooConfig.Builder()
-                .setClientId("<YOUR CLIENT ID>")
-                .setClientSecret("<YOUR CLIENT SECRET>")
-                .setRedirectUri("http://example.com/oauth/callback")
-                .build();
+val yahooConfig = YahooConfig.Builder()
+                .setClientId(getString(R.string.yahoo_api_key))
+                .setClientSecret(getString(R.string.yahoo_api_secret))
+                .setRedirectUri("http://example.com")
+                .build()
 
-RxSocialLogin.addType(SocialType.YAHOO, yahooConfig);
+RxSocialLogin.addType(PlatformType.YAHOO, yahooConfig)
 ```
