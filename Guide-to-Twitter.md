@@ -6,12 +6,11 @@ implementation 'com.twitter.sdk.android:twitter:3.3.0'
 ```
 
 ## Config Objects
-```Java
-TwitterConfig twitterConfig = new TwitterConfig.Builder()
-                .setConsumerKey("<YOUR-API-KEY>")
-                .setConsumerSecret("<YOUR-API-KEY>")
-                .build();
+```
+val twitterConfig = TwitterConfig.Builder()
+                .setConsumerKey(getString(R.string.twitter_api_id))
+                .setConsumerSecret(getString(R.string.twitter_api_secret))
+                .build()
 
-
-RxSocialLogin.addType(SocialType.TWITTER, twitterConfig);
+RxSocialLogin.addType(PlatformType.TWITTER, twitterConfig)
 ```
