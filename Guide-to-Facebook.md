@@ -24,5 +24,5 @@ FacebookConfig facebookConfig = new FacebookConfig.Builder()
                 .build();
 
 
-SocialLogin.addType(SocialType.FACEBOOK, facebookConfig);
+RxSocialLogin.addType(SocialType.FACEBOOK, facebookConfig);
 ```
