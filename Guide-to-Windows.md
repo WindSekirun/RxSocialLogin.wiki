@@ -31,9 +31,5 @@ windows_api_scheme has special rule for strings. if your app-id is `51024a12-33b
 
 ## Config Objects
 ```kotlin
-val windowsConfig = WindowsConfig.Builder()
-                .setClientId(getString(R.string.windows_api_key))
-                .build()
-
-RxSocialLogin.addType(PlatformType.WINDOWS, windowsConfig)
+windows(getString(R.string.windows_api_key))
 ```
