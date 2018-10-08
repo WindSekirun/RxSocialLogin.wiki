@@ -16,10 +16,7 @@ implementation 'com.google.firebase:firebase-auth:15.0.0'
 
 ## Config Objects
 ```Java
-val googleConfig = GoogleConfig.Builder()
-                .setRequireEmail()
-                .setClientTokenId(getString(R.string.server_client_id))
-                .build()
-
-RxSocialLogin.addType(PlatformType.GOOGLE, googleConfig)
+google(getString(R.string.google_api_key)) {
+                requireEmail = true
+            }
 ```
