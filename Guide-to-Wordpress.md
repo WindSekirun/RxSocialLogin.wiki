@@ -1,10 +1,8 @@
 ## Config Objects
 ```
-val wordpressConfig = WordpressConfig.Builder()
-                .setClientId(getString(R.string.wordpress_api_key))
-                .setClientSecret(getString(R.string.wordpress_api_secret))
-                .setRedirectUri("http://example.com/oauth/callback")
-                .build()
-
-RxSocialLogin.addType(PlatformType.WORDPRESS, wordpressConfig)
+wordpress(getString(R.string.wordpress_api_key),
+                    getString(R.string.wordpress_api_secret),
+                    getString(R.string.wordpress_redirect_uri)) {
+                activityTitle = "Login to Wordpress"
+            }
 ```
