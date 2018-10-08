@@ -11,10 +11,5 @@ implementation ('com.foursquare:foursquare-android-oauth:1.0.3') {
 
 ## Config Objects
 ```kotlin
-val foursquareConfig = FoursquareConfig.Builder()
-                .setClientId(getString(R.string.foursquare_api_key))
-                .setClientSecret(getString(R.string.foursquare_api_secret))
-                .build()
-
-RxSocialLogin.addType(PlatformType.FOURSQUARE, foursquareConfig)
+foursquare(getString(R.string.foursquare_api_key), getString(R.string.foursquare_api_secret))
 ```
