@@ -7,9 +7,7 @@ implementation 'com.vk:androidsdk:1.6.9'
 
 ## Config Objects
 ```kotlin
-val vkConfig = VKConfig.Builder()
-                .setRequireEmail()
-                .build()
-
-RxSocialLogin.addType(PlatformType.VK, vkConfig)
+vk {
+                requireEmail = true
+            }
 ```
