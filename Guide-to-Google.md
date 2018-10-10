@@ -17,6 +17,6 @@ implementation 'com.google.firebase:firebase-auth:15.0.0'
 ## Config Objects
 ```Java
 google(getString(R.string.google_api_key)) {
-                requireEmail = true
-            }
+    requireEmail = true
+}
 ```

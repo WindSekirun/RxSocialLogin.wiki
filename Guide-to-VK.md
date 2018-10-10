@@ -8,6 +8,6 @@ implementation 'com.vk:androidsdk:1.6.9'
 ## Config Objects
 ```kotlin
 vk {
-                requireEmail = true
-            }
+    requireEmail = true
+}
 ```

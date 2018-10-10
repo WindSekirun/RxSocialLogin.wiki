@@ -21,9 +21,9 @@ add this statement in `AndroidManifest.xml`
 ## Config Objects
 ```Java
 kakao {
-                requireAgeRange = true
-                requireBirthday = true
-                requireEmail = true
-                requireGender = true
-            }
+    requireAgeRange = true
+    requireBirthday = true
+    requireEmail = true
+    requireGender = true
+}
 ```

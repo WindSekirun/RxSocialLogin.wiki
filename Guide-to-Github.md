@@ -9,7 +9,7 @@ implementation 'com.google.firebase:firebase-auth:15.0.0'
 ## Config Objects
 ```Java
 github(getString(R.string.github_api_key), getString(R.string.github_api_secret)) {
-                scopeConfig = arrayListOf()
-                activityTitle = "Login to Github"
-            }
+    scopeConfig = arrayListOf()
+    activityTitle = "Login to Github"
+}
 ```

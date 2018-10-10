@@ -19,8 +19,8 @@ add this statement in `AndroidManifest.xml`
 ## Config Objects
 ```kotlin
 facebook(getString(R.string.facebook_api_key)) {
-                behaviorOnCancel = true
-                requireWritePermissions = false
-                imageEnum = FacebookConfig.FacebookImageEnum.Large
-            }
+    behaviorOnCancel = true
+    requireWritePermissions = false
+    imageEnum = FacebookConfig.FacebookImageEnum.Large
+}
 ```
